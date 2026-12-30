@@ -1,7 +1,7 @@
 {
   "id": "AS45-154CE4E7D966EBC80F91",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Инженер протоколов взаимодействия агентов",
   "agent": "avto-agent-protocol-engineer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "fedeafb072d59d8a2f5c5e42b98ad2434f600d065abbdc5df5d55a596eec54b0"
+  "licensee": "public",
+  "terms_sha256": "2590c21d664b90137aeebc5af1d0e184065091d4bc84464694ae2f8477335c1f",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
